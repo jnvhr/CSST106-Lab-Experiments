@@ -1,0 +1,33 @@
+{
+  "quantitative": [
+    {
+      "method": "Otsu Global Threshold",
+      "iou": 0.9993,
+      "dice": 0.9996
+    },
+    {
+      "method": "Adaptive Threshold",
+      "iou": 0.3486,
+      "dice": 0.5169
+    },
+    {
+      "method": "Seeded Region Growing",
+      "iou": 0.9738,
+      "dice": 0.9867
+    },
+    {
+      "method": "Watershed (Region-Based)",
+      "iou": 0.9777,
+      "dice": 0.9887
+    },
+    {
+      "method": "Canny + Closed Contours",
+      "iou": 0.9785,
+      "dice": 0.9891
+    }
+  ],
+  "semantic_summary": [
+    "Cat (skimage.data.chelsea): background (21.4%), cat (78.6%)",
+    "Astronaut (skimage.data.astronaut): background (56.1%), person (43.9%)"
+  ]
+}

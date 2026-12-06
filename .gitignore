@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+References/
+portfolio_homepage_options.html
+portfolio_option_c.html
+step3_wireframes.html
+step3_asset_sheet.html

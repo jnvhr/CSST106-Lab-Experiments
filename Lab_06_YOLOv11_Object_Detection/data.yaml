@@ -1,0 +1,5 @@
+path: /Users/jnvhr/Documents/CSST106 Lab Experiments/Lab_06_YOLOv11_Object_Detection/dataset
+train: images/train
+val: images/val
+nc: 3
+names: ['red_circle_sign', 'blue_square_box', 'green_triangle_marker']

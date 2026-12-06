@@ -1,0 +1,15 @@
+{
+  "epochs": 15,
+  "imgsz": 320,
+  "n_train": 48,
+  "n_val": 12,
+  "classes": [
+    "red_circle_sign",
+    "blue_square_box",
+    "green_triangle_marker"
+  ],
+  "precision": 0.9738,
+  "recall": 0.9812,
+  "mAP50": 1.0,
+  "mAP50_95": 0.9428
+}

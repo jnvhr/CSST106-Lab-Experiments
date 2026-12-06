@@ -1,0 +1,62 @@
+{
+  "n_samples": 1288,
+  "h": 50,
+  "w": 37,
+  "n_features": 1850,
+  "n_classes": 7,
+  "target_names": [
+    "Ariel Sharon",
+    "Colin Powell",
+    "Donald Rumsfeld",
+    "George W Bush",
+    "Gerhard Schroeder",
+    "Hugo Chavez",
+    "Tony Blair"
+  ],
+  "n_train": 1030,
+  "n_test": 258,
+  "n_components": 150,
+  "pca_time_s": 0.055,
+  "svm_time_s": 0.086,
+  "accuracy_whiten": 84.88,
+  "accuracy_no_whiten": 79.46,
+  "n_90_variance": 85,
+  "var_at_n90_pct": 90.0,
+  "var_at_150_pct": 94.56,
+  "n_misclassified": 39,
+  "classification_report": "                   precision    recall  f1-score   support\n\n     Ariel Sharon       1.00      0.64      0.78        11\n     Colin Powell       0.63      0.96      0.76        47\n  Donald Rumsfeld       0.83      0.68      0.75        22\n    George W Bush       0.94      0.91      0.92       119\nGerhard Schroeder       0.89      0.89      0.89        19\n      Hugo Chavez       1.00      0.46      0.63        13\n       Tony Blair       0.95      0.78      0.86        27\n\n         accuracy                           0.85       258\n        macro avg       0.89      0.76      0.80       258\n     weighted avg       0.88      0.85      0.85       258\n",
+  "failed_examples": [
+    {
+      "pred": "George W Bush",
+      "true": "Tony Blair"
+    },
+    {
+      "pred": "Colin Powell",
+      "true": "George W Bush"
+    },
+    {
+      "pred": "George W Bush",
+      "true": "Donald Rumsfeld"
+    },
+    {
+      "pred": "George W Bush",
+      "true": "Donald Rumsfeld"
+    },
+    {
+      "pred": "Colin Powell",
+      "true": "Donald Rumsfeld"
+    },
+    {
+      "pred": "Colin Powell",
+      "true": "George W Bush"
+    },
+    {
+      "pred": "Colin Powell",
+      "true": "George W Bush"
+    },
+    {
+      "pred": "Colin Powell",
+      "true": "Donald Rumsfeld"
+    }
+  ]
+}
